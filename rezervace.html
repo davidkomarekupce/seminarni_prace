@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rezervace místnosti 303 | Deskly</title>
+  <meta name="description" content="Požadavek na rezervaci místa v kanceláři 303.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="reserve">
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"> deskly</a>
+    <button class="burger" type="button" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Hlavní navigace">
+      <ul><li><a href="index.html">Úvod</a></li><li><a href="kancelare.html">Kanceláře</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul>
+      <p class="actions"><a class="link" href="ucet.html">Přihlásit se</a> <a class="btn" href="kancelare.html">Rezervovat místo</a></p>
+    </nav>
+  </header>
+  <main id="obsah">
+
+    <div class="wrap top">
+      <nav class="crumbs" aria-label="Drobečková navigace"><ol><li><a href="kancelare.html">Kanceláře</a></li><li aria-current="page">Místnost 303</li></ol></nav>
+      <div class="title-row"><div><h1>Místnost 303</h1><p class="meta">Duo, 3. patro, rezervujete jedno nebo obě místa</p></div><p class="badge warn">1 volné místo</p></div>
+      <div class="gallery"><img src="https://images.unsplash.com/photo-1656646424651-95b048b70b1b?auto=format&amp;fit=crop&amp;w=1100&amp;h=720&amp;q=75" alt="Prosklená kancelář se dvěma stoly" width="1100" height="720"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=600&amp;h=360&amp;q=75" alt="Chodba s prosklenými kancelářemi" width="600" height="360" loading="lazy"><img src="https://images.unsplash.com/photo-1606836576983-8b458e75221d?auto=format&amp;fit=crop&amp;w=600&amp;h=360&amp;q=75" alt="Kavárna na patře" width="600" height="360" loading="lazy"></div>
+      <div class="booking">
+        <form id="rezervace" action="moje-rezervace.html" method="get">
+          <section class="box" aria-labelledby="den"><h2 id="den">Obsazenost 14. prosince</h2><div class="timeline" role="img" aria-label="Jedno místo obsazeno od 8:00 do 14:00, jinak volno"><i class="part" style="left:12.12%;width:36.36%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p></section>
+          <fieldset class="box"><legend>Kdy přijdete</legend>
+            <div class="row">
+              <p><label for="datum">Den</label><input id="datum" name="datum" type="date" value="2026-12-14" min="2026-12-10" required></p>
+              <p><label for="od">Od</label><input id="od" name="od" type="time" value="09:00" min="06:00" max="22:30" step="900" required></p>
+              <p><label for="do">Do</label><input id="do" name="do" type="time" value="13:00" min="06:00" max="22:30" step="900" required></p>
+            </div>
+          </fieldset>
+          <fieldset class="box"><legend>Počet míst</legend>
+            <div class="pills"><label class="pill"><input type="radio" name="mista" value="1" checked><span>1 místo</span></label><label class="pill"><input type="radio" name="mista" value="2" disabled><span>2 místa (obsazeno)</span></label></div>
+          </fieldset>
+          <fieldset class="box"><legend>Vybavení</legend><div class="pills"><label class="pill"><input type="checkbox" name="vybaveni" value="Monitor" checked><span>Monitor</span></label><label class="pill"><input type="checkbox" name="vybaveni" value="Kávovar"><span>Kávovar</span></label></div></fieldset>
+          <fieldset class="box repeat"><legend>Opakování</legend>
+            <div class="pills"><label class="pill"><input type="radio" name="opakovani" value="jednorazova" checked><span>Jednorázová</span></label><label class="pill"><input type="radio" name="opakovani" value="pravidelna" id="pravidelna"><span>Pravidelná</span></label></div>
+            <div class="interval">
+              <p><label for="interval">Interval opakování</label><select id="interval" name="interval"><option>Každý den</option><option selected>Každý týden</option><option>Každé dva týdny</option><option>Každý měsíc</option></select></p>
+              <p><label for="konec">Opakovat do</label><input id="konec" name="konec" type="date" value="2027-01-31" min="2026-12-14"></p>
+            </div>
+          </fieldset>
+        </form>
+        <aside class="box summary" aria-labelledby="souhrn">
+          <h2 id="souhrn">Vaše rezervace</h2>
+          <dl><dt>Termín</dt><dd>po 14. 12., 9:00 až 13:00</dd><dt>Místa</dt><dd>1 z 2</dd><dt>Priorita</dt><dd>Běžná (podle role)</dd></dl>
+          <p class="total"><span>Celkem</span> <strong>360 Kč</strong></p>
+          <button class="btn btn-lg" type="submit" form="rezervace">Odeslat požadavek</button>
+          <p class="note">Zrušení do <time datetime="2026-12-13T09:00">neděle 13. 12. v 9:00</time> je s vrácením peněz.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap cols">
+      <div><p class="logo">deskly</p><p>Kanceláře na hodiny od firmy Kulatý stůl s.r.o.</p></div>
+      <div><h2>Prostory</h2><ul><li><a href="kancelare.html">Všechny kanceláře</a></li><li><a href="rezervace.html">Rezervace místnosti</a></li><li><a href="index.html#vip">Členství VIP</a></li></ul></div>
+      <div><h2>Účet</h2><ul><li><a href="ucet.html">Přihlášení a registrace</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul></div>
+      <div><h2>Otevírací doba</h2><p>Každý den od <time datetime="06:00">6:00</time> do <time datetime="22:30">22:30</time></p></div>
+    </div>
+    <p class="wrap small">Školní projekt, údaje na webu jsou ukázkové. Fotografie z Unsplash.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administrace | Deskly</title>
+  <meta name="description" content="Přehledy obsazenosti, důvody zrušení a správa dat.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="adm">
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"> deskly</a>
+    <button class="burger" type="button" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Hlavní navigace">
+      <ul><li><a href="index.html">Úvod</a></li><li><a href="kancelare.html">Kanceláře</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html" aria-current="page">Administrace</a></li></ul>
+      <p class="actions"><a class="link" href="ucet.html">Přihlásit se</a> <a class="btn" href="kancelare.html">Rezervovat místo</a></p>
+    </nav>
+  </header>
+  <main id="obsah">
+
+    <div class="wrap admin">
+      <nav class="side" aria-label="Sekce administrace">
+        <ul><li><a href="#dny">Obsazenost</a></li><li><a href="#duvody">Důvody zrušení</a></li><li><a href="#kancelare">Kanceláře</a></li><li><a href="#vybaveni">Vybavení</a></li><li><a href="#uzivatele">Uživatelé a role</a></li><li><a href="#ciselnik">Číselník</a></li></ul>
+      </nav>
+      <div class="admin-main">
+        <h1>Přehled provozu</h1>
+        <ul class="kpis"><li><span>Obsazenost tento týden</span><strong>55 %</strong></li><li><span>Rezervace v listopadu</span><strong>412</strong></li><li><span>Zrušené v listopadu</span><strong>50</strong></li><li><span>Čekatelé nyní</span><strong>7</strong></li></ul>
+        <div class="charts">
+          <section class="box" aria-labelledby="dny"><h2 id="dny">Obsazenost po dnech, 49. týden</h2>
+            <ul class="bars" aria-label="Obsazenost po dnech"><li><span class="val">62 %</span><span class="bar" style="height:62%"></span><span class="cat">Po</span></li><li><span class="val">78 %</span><span class="bar" style="height:78%"></span><span class="cat">Út</span></li><li><span class="val">84 %</span><span class="bar" style="height:84%"></span><span class="cat">St</span></li><li><span class="val">71 %</span><span class="bar" style="height:71%"></span><span class="cat">Čt</span></li><li><span class="val">55 %</span><span class="bar" style="height:55%"></span><span class="cat">Pá</span></li><li><span class="val">22 %</span><span class="bar" style="height:22%"></span><span class="cat">So</span></li><li><span class="val">14 %</span><span class="bar" style="height:14%"></span><span class="cat">Ne</span></li></ul></section>
+          <section class="box" aria-labelledby="mesice"><h2 id="mesice">Obsazenost po měsících, 2026</h2>
+            <ul class="bars" aria-label="Obsazenost po měsících od června do listopadu"><li><span class="val">48 %</span><span class="bar" style="height:48%"></span><span class="cat">čen</span></li><li><span class="val">34 %</span><span class="bar" style="height:34%"></span><span class="cat">čvc</span></li><li><span class="val">31 %</span><span class="bar" style="height:31%"></span><span class="cat">srp</span></li><li><span class="val">57 %</span><span class="bar" style="height:57%"></span><span class="cat">zář</span></li><li><span class="val">66 %</span><span class="bar" style="height:66%"></span><span class="cat">říj</span></li><li><span class="val">73 %</span><span class="bar" style="height:73%"></span><span class="cat">lis</span></li></ul></section>
+        </div>
+        <section class="box" aria-labelledby="duvody"><h2 id="duvody">Proč lidé ruší, listopad</h2><ul class="reasons"><li><span>Změna programu</span><meter min="0" max="100" value="38">38 %</meter><strong>38 %</strong></li><li><span>Nemoc</span><meter min="0" max="100" value="24">24 %</meter><strong>24 %</strong></li><li><span>Pracuji z domova</span><meter min="0" max="100" value="19">19 %</meter><strong>19 %</strong></li><li><span>Našel jsem jiný termín</span><meter min="0" max="100" value="12">12 %</meter><strong>12 %</strong></li><li><span>Jiný důvod</span><meter min="0" max="100" value="7">7 %</meter><strong>7 %</strong></li></ul></section>
+        <section class="box" aria-labelledby="kancelare"><h2 id="kancelare">Kanceláře</h2>
+          <div class="scroll"><table><caption class="sr">Seznam kanceláří</caption><thead><tr><th scope="col">Číslo</th><th scope="col">Typ</th><th scope="col">Patro</th><th scope="col">Kapacita</th><th scope="col">VIP</th><th scope="col"><span class="sr">Akce</span></th></tr></thead><tbody><tr><th scope="row">301</th><td>Sólo</td><td>3</td><td>1</td><td>ne</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">303</th><td>Duo</td><td>3</td><td>2</td><td>ne</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">304</th><td>Sólo</td><td>3</td><td>1</td><td>ano</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">305</th><td>Trio</td><td>3</td><td>3</td><td>ne</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">306</th><td>Zasedací místnost</td><td>3</td><td>8</td><td>ne</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr></tbody></table></div></section>
+        <div class="charts">
+          <section class="box" aria-labelledby="vybaveni"><h2 id="vybaveni">Vybavení</h2>
+            <div class="scroll"><table><caption class="sr">Vybavení</caption><thead><tr><th scope="col">Položka</th><th scope="col">V místnostech</th><th scope="col"><span class="sr">Akce</span></th></tr></thead><tbody><tr><th scope="row">Monitor</th><td>301 až 305</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Projektor</th><td>305, 306</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Kávovar</th><td>303, 304, 306</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Kavárna</th><td>304</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr></tbody></table></div></section>
+          <section class="box" aria-labelledby="ciselnik"><h2 id="ciselnik">Číselník důvodů zrušení</h2>
+            <div class="scroll"><table><caption class="sr">Důvody zrušení</caption><thead><tr><th scope="col">Důvod</th><th scope="col">Použito</th><th scope="col"><span class="sr">Akce</span></th></tr></thead><tbody><tr><th scope="row">Změna programu</th><td>19×</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Nemoc</th><td>12×</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Pracuji z domova</th><td>10×</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Našel jsem jiný termín</th><td>6×</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Jiný důvod</th><td>3×</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr></tbody></table></div></section>
+        </div>
+        <section class="box" aria-labelledby="uzivatele"><h2 id="uzivatele">Uživatelé a role</h2>
+          <div class="scroll"><table><caption class="sr">Uživatelé</caption><thead><tr><th scope="col">Jméno</th><th scope="col">E-mail</th><th scope="col">Role</th><th scope="col"><span class="sr">Akce</span></th></tr></thead><tbody><tr><th scope="row">Jana Nováková</th><td>jana@example.com</td><td>Běžný</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Petr Dvořák</th><td>petr@example.com</td><td>VIP</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr><tr><th scope="row">Eva Malá</th><td>eva@example.com</td><td>Správce</td><td><a href="#upravit">Upravit<span class="sr"> položku {r[0]}</span></a></td></tr></tbody></table></div></section>
+        <section class="box" aria-labelledby="upravit"><h2 id="upravit">Přidat nebo upravit kancelář</h2>
+          <form class="edit" action="administrace.html" method="get">
+            <p><label for="cislo">Číslo místnosti</label><input id="cislo" name="cislo" inputmode="numeric" required></p>
+            <p><label for="typ">Typ</label><select id="typ" name="typ"><option>Sólo</option><option>Duo</option><option>Trio</option><option>Zasedací místnost</option></select></p>
+            <p><label for="patro">Patro</label><input id="patro" name="patro" type="number" min="0" max="10" required></p>
+            <p><label for="kapacita">Kapacita</label><input id="kapacita" name="kapacita" type="number" min="1" max="20" required></p>
+            <label class="check"><input type="checkbox" name="vip"> Jen pro VIP</label>
+            <button class="btn" type="submit">Uložit kancelář</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap cols">
+      <div><p class="logo">deskly</p><p>Kanceláře na hodiny od firmy Kulatý stůl s.r.o.</p></div>
+      <div><h2>Prostory</h2><ul><li><a href="kancelare.html">Všechny kanceláře</a></li><li><a href="rezervace.html">Rezervace místnosti</a></li><li><a href="index.html#vip">Členství VIP</a></li></ul></div>
+      <div><h2>Účet</h2><ul><li><a href="ucet.html">Přihlášení a registrace</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul></div>
+      <div><h2>Otevírací doba</h2><p>Každý den od <time datetime="06:00">6:00</time> do <time datetime="22:30">22:30</time></p></div>
+    </div>
+    <p class="wrap small">Školní projekt, údaje na webu jsou ukázkové. Fotografie z Unsplash.</p>
+  </footer>
+</body>
+</html>

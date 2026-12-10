@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kancelář na hodinu | Deskly</title>
+  <meta name="description" content="Rezervujte si tichou kancelář jen na dobu, kterou opravdu potřebujete.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"> deskly</a>
+    <button class="burger" type="button" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Hlavní navigace">
+      <ul><li><a href="index.html" aria-current="page">Úvod</a></li><li><a href="kancelare.html">Kanceláře</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul>
+      <p class="actions"><a class="link" href="ucet.html">Přihlásit se</a> <a class="btn" href="kancelare.html">Rezervovat místo</a></p>
+    </nav>
+  </header>
+  <main id="obsah">
+
+    <section class="hero">
+      <img class="bg" src="https://images.unsplash.com/photo-1604328727766-a151d1045ab4?auto=format&amp;fit=crop&amp;w=1920&amp;h=1100&amp;q=75" alt="Lidé pracují u notebooků ve světlém coworkingovém prostoru" width="1920" height="1100">
+      <div class="wrap">
+        <h1>Kancelář, kterou platíte jen když pracujete</h1>
+        <p>Tichá místnost od jedné hodiny. Bez smlouvy a bez nájmu, rezervace za minutu.</p>
+        <p class="hero-actions"><a class="btn btn-lg" href="kancelare.html">Vybrat kancelář</a> <a class="btn btn-lg btn-light" href="#typy">Co nabízíme</a></p>
+      </div>
+    </section>
+    <div class="wrap search-wrap"><form class="search" action="kancelare.html" method="get">
+          <p><label for="datum">Kdy přijdete</label><input id="datum" name="datum" type="date" value="2026-12-14" min="2026-12-10" required></p>
+          <p><label for="od">Od</label><input id="od" name="od" type="time" value="09:00" min="06:00" max="22:30" step="900" required></p>
+          <p><label for="do">Do</label><input id="do" name="do" type="time" value="13:00" min="06:00" max="22:30" step="900" required></p>
+          <p><label for="typ">Typ místnosti</label><select id="typ" name="typ"><option>Všechny typy</option><option>Sólo</option><option>Duo</option><option>Trio</option><option>Zasedací místnost</option></select></p>
+          <button class="btn" type="submit">Najít volné místo</button>
+        </form></div>
+
+    <section class="wrap section" aria-labelledby="typy">
+      <header class="section-head"><h2 id="typy">Vyberte si místnost</h2><p>Čtyři typy kanceláří pro soustředěnou práci i společné schůzky.</p></header>
+      <ul class="cards four"><li><article class="card"><img src="https://images.unsplash.com/photo-1765371512336-99c2b1c6975f?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Malá kancelář s jedním stolem a obrazy na stěně" width="800" height="560" loading="lazy"><div class="card-body"><h3>Sólo</h3><p>Zavřené dveře a stůl jen pro vás. Na soustředěnou práci a hovory.</p><p class="price"><strong>120 Kč</strong> za hodinu</p><a class="more" href="kancelare.html">Ukázat volné<span class="sr"> místnosti: Sólo</span></a></div></article></li><li><article class="card"><img src="https://images.unsplash.com/photo-1656646424651-95b048b70b1b?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Prosklená kancelář se dvěma pracovními stoly" width="800" height="560" loading="lazy"><div class="card-body"><h3>Duo</h3><p>Rezervujete jedno místo ze dvou. Ideální pro dvojici i jednotlivce.</p><p class="price"><strong>90 Kč</strong> za místo a hodinu</p><a class="more" href="kancelare.html">Ukázat volné<span class="sr"> místnosti: Duo</span></a></div></article></li><li><article class="card"><img src="https://images.unsplash.com/photo-1595846265893-f433f6cca81d?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Světlá kancelář se stolem, křesly a pohovkou" width="800" height="560" loading="lazy"><div class="card-body"><h3>Trio</h3><p>Tři místa v jedné místnosti pro malý tým, který chce být spolu.</p><p class="price"><strong>80 Kč</strong> za místo a hodinu</p><a class="more" href="kancelare.html">Ukázat volné<span class="sr"> místnosti: Trio</span></a></div></article></li><li><article class="card"><img src="https://images.unsplash.com/photo-1571624436279-b272aff752b5?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Zasedací místnost s oválným stolem a koženými židlemi" width="800" height="560" loading="lazy"><div class="card-body"><h3>Zasedací místnost</h3><p>Celá místnost pro až 8 lidí s projektorem na schůzky a workshopy.</p><p class="price"><strong>350 Kč</strong> za hodinu</p><a class="more" href="kancelare.html">Ukázat volné<span class="sr"> místnosti: Zasedací místnost</span></a></div></article></li></ul>
+    </section>
+
+    <section class="wrap section split" aria-labelledby="proc">
+      <img src="https://images.unsplash.com/photo-1606836576983-8b458e75221d?auto=format&amp;fit=crop&amp;w=900&amp;h=720&amp;q=75" alt="Společná kavárna s dřevěnými stoly a rostlinami" width="900" height="720" loading="lazy">
+      <div>
+        <h2 id="proc">Přijdete a pracujete, o zbytek se staráme my</h2>
+        <p>Deskly je pro freelancery, kterým doma chybí klid a klasický pronájem kanceláře se nevyplatí.</p>
+        <ul class="ticks"><li>Monitory, projektor a kávovar v místnostech</li><li>Kavárna přímo na patře</li><li>Jednorázová i pravidelná rezervace</li><li>Peníze zpět při zrušení 24 hodin předem</li></ul>
+        <a class="btn btn-dark" href="ucet.html">Založit účet zdarma</a>
+      </div>
+    </section>
+
+    <section class="band section" aria-labelledby="postup">
+      <div class="wrap">
+        <header class="section-head"><h2 id="postup">Jak rezervace funguje</h2></header>
+        <ol class="steps">
+          <li><h3>Pošlete požadavek</h3><p>Zvolíte kancelář, čas, počet míst a vybavení, které potřebujete.</p></li>
+          <li><h3>Dostanete potvrzení</h3><p>Je volno? Rezervace je hned vaše. Není? Zařadíme vás mezi čekatele podle priority a času.</p></li>
+          <li><h3>Přijdete, nebo zrušíte</h3><p>Zrušit můžete kdykoli. Alespoň 24 hodin předem vracíme celou částku.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap section" id="vip" aria-labelledby="vip-h">
+      <header class="section-head"><h2 id="vip-h">Členství</h2><p>Základní účet je zdarma. VIP otevře lepší místnosti a posune vás ve frontě.</p></header>
+      <ul class="plans">
+        <li><article class="plan-card"><h3>Základní účet</h3><p class="amount"><strong>0 Kč</strong> měsíčně</p><ul class="ticks"><li>Rezervace běžných kanceláří</li><li>Čekací listina</li><li>Platíte jen rezervované hodiny</li></ul><a class="btn btn-outline" href="ucet.html">Založit účet</a></article></li>
+        <li><article class="plan-card featured"><h3>Role VIP</h3><p class="amount"><strong>590 Kč</strong> měsíčně</p><ul class="ticks"><li>Vše ze základního účtu</li><li>Přístup do VIP kanceláří</li><li>Vyšší priorita na čekací listině</li></ul><a class="btn" href="ucet.html">Koupit VIP</a></article></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap cols">
+      <div><p class="logo">deskly</p><p>Kanceláře na hodiny od firmy Kulatý stůl s.r.o.</p></div>
+      <div><h2>Prostory</h2><ul><li><a href="kancelare.html">Všechny kanceláře</a></li><li><a href="rezervace.html">Rezervace místnosti</a></li><li><a href="index.html#vip">Členství VIP</a></li></ul></div>
+      <div><h2>Účet</h2><ul><li><a href="ucet.html">Přihlášení a registrace</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul></div>
+      <div><h2>Otevírací doba</h2><p>Každý den od <time datetime="06:00">6:00</time> do <time datetime="22:30">22:30</time></p></div>
+    </div>
+    <p class="wrap small">Školní projekt, údaje na webu jsou ukázkové. Fotografie z Unsplash.</p>
+  </footer>
+</body>
+</html>

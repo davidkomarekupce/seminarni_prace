@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moje rezervace | Deskly</title>
+  <meta name="description" content="Nadcházející rezervace, pořadí čekatele a historie.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="mine">
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"> deskly</a>
+    <button class="burger" type="button" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Hlavní navigace">
+      <ul><li><a href="index.html">Úvod</a></li><li><a href="kancelare.html">Kanceláře</a></li><li><a href="moje-rezervace.html" aria-current="page">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul>
+      <p class="actions"><a class="link" href="ucet.html">Přihlásit se</a> <a class="btn" href="kancelare.html">Rezervovat místo</a></p>
+    </nav>
+  </header>
+  <main id="obsah">
+
+    <div class="wrap top">
+      <div class="title-row"><div><h1>Dobrý den, Jano</h1><p class="meta">Běžný účet. <a href="index.html#vip">Přejít na VIP</a></p></div><a class="btn" href="kancelare.html">Nová rezervace</a></div>
+      <div class="account">
+        <section aria-labelledby="nadch">
+          <h2 id="nadch">Nadcházející</h2>
+          <ul class="tickets">
+            <li><article class="ticket">
+          <img src="https://images.unsplash.com/photo-1765371512336-99c2b1c6975f?auto=format&amp;fit=crop&amp;w=480&amp;h=480&amp;q=75" alt="" width="480" height="480" loading="lazy">
+          <div class="ticket-body">
+            <p class="badge ok">Potvrzená</p>
+            <h3>Místnost 301, sólo</h3>
+            <p class="when"><time datetime="2026-12-11">pátek 11. prosince</time>, 15:00 až 18:00</p><p class="meta">Jednorázová, 360 Kč</p>
+            <details><summary>Zrušit rezervaci</summary>
+              <form action="moje-rezervace.html" method="get">
+                <p class="note">Do začátku zbývá méně než 24 hodin, peníze se nevrátí.</p>
+                <p><label for="duvod1">Důvod zrušení</label><select id="duvod1" name="duvod" required><option value="">Vyberte důvod</option><option>Změna programu</option><option>Nemoc</option><option>Pracuji z domova</option><option>Našel jsem jiný termín</option><option>Jiný důvod</option></select></p>
+                <button class="btn btn-danger" type="submit">Potvrdit zrušení</button>
+              </form>
+            </details>
+          </div>
+        </article></li>
+            <li><article class="ticket">
+          <img src="https://images.unsplash.com/photo-1656646424651-95b048b70b1b?auto=format&amp;fit=crop&amp;w=480&amp;h=480&amp;q=75" alt="" width="480" height="480" loading="lazy">
+          <div class="ticket-body">
+            <p class="badge ok">Potvrzená</p>
+            <h3>Místnost 303, duo</h3>
+            <p class="when"><time datetime="2026-12-14">pondělí 14. prosince</time>, 9:00 až 13:00</p><p class="meta">Každý týden, 1 místo, 360 Kč</p>
+            <details><summary>Zrušit rezervaci</summary>
+              <form action="moje-rezervace.html" method="get">
+                <p class="note">Zrušíte více než 24 hodin předem, vrátíme vám 360 Kč.</p>
+                <p><label for="duvod2">Důvod zrušení</label><select id="duvod2" name="duvod" required><option value="">Vyberte důvod</option><option>Změna programu</option><option>Nemoc</option><option>Pracuji z domova</option><option>Našel jsem jiný termín</option><option>Jiný důvod</option></select></p>
+                <button class="btn btn-danger" type="submit">Potvrdit zrušení</button>
+              </form>
+            </details>
+          </div>
+        </article></li>
+          </ul>
+        </section>
+        <section class="box waiting" aria-labelledby="cek">
+          <h2 id="cek">Čekám na uvolnění</h2>
+          <p><strong>Místnost 302</strong>, 14. prosince od 9:00 do 13:00</p>
+          <ol class="queue">
+            <li><span>Čekatel s rolí VIP</span><small>zadáno 8. 12. v 16:40</small></li>
+            <li class="me"><span>Vy</span><small>zadáno 8. 12. v 10:05</small></li>
+            <li><span>Běžný uživatel</span><small>zadáno 9. 12. v 08:12</small></li>
+          </ol>
+          <p class="note">Rozhoduje priorita, při stejné prioritě čas zadání. Až se místnost uvolní, nabídneme ji prvnímu v pořadí.</p>
+        </section>
+        <section class="history" aria-labelledby="hist">
+          <h2 id="hist">Historie</h2>
+          <div class="scroll box"><table>
+            <caption class="sr">Minulé a zrušené rezervace</caption>
+            <thead><tr><th scope="col">Termín</th><th scope="col">Místnost</th><th scope="col">Stav</th><th scope="col">Důvod zrušení</th><th scope="col">Zrušeno</th><th scope="col">Vráceno</th></tr></thead>
+            <tbody>
+              <tr><td>2. 12.</td><td>306</td><td>Proběhla</td><td>nezrušeno</td><td>nezrušeno</td><td>0 Kč</td></tr>
+              <tr><td>27. 11.</td><td>301</td><td>Zrušená</td><td>Nemoc</td><td>27. 11. v 7:20</td><td>0 Kč</td></tr>
+              <tr><td>20. 11.</td><td>305</td><td>Zrušená</td><td>Změna programu</td><td>17. 11. v 18:02</td><td>320 Kč</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap cols">
+      <div><p class="logo">deskly</p><p>Kanceláře na hodiny od firmy Kulatý stůl s.r.o.</p></div>
+      <div><h2>Prostory</h2><ul><li><a href="kancelare.html">Všechny kanceláře</a></li><li><a href="rezervace.html">Rezervace místnosti</a></li><li><a href="index.html#vip">Členství VIP</a></li></ul></div>
+      <div><h2>Účet</h2><ul><li><a href="ucet.html">Přihlášení a registrace</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul></div>
+      <div><h2>Otevírací doba</h2><p>Každý den od <time datetime="06:00">6:00</time> do <time datetime="22:30">22:30</time></p></div>
+    </div>
+    <p class="wrap small">Školní projekt, údaje na webu jsou ukázkové. Fotografie z Unsplash.</p>
+  </footer>
+</body>
+</html>

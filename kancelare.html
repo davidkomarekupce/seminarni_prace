@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanceláře | Deskly</title>
+  <meta name="description" content="Přehled kanceláří, jejich vybavení a obsazenosti během dne.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="offices">
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="34" height="34"> deskly</a>
+    <button class="burger" type="button" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Hlavní navigace">
+      <ul><li><a href="index.html">Úvod</a></li><li><a href="kancelare.html" aria-current="page">Kanceláře</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul>
+      <p class="actions"><a class="link" href="ucet.html">Přihlásit se</a> <a class="btn" href="kancelare.html">Rezervovat místo</a></p>
+    </nav>
+  </header>
+  <main id="obsah">
+
+    <section class="page-hero">
+      <img class="bg" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;w=1920&amp;h=560&amp;q=75" alt="" width="1920" height="560">
+      <div class="wrap"><h1>Najděte si místo na práci</h1><p>Volné termíny pro <time datetime="2026-12-14">pondělí 14. prosince</time>, od 9:00 do 13:00.</p></div>
+    </section>
+    <div class="wrap">
+      <form class="filterbar" action="kancelare.html" method="get">
+        <fieldset><legend>Typ místnosti</legend><div class="pills"><label class="pill"><input type="checkbox" name="typ" value="Sólo" checked><span>Sólo</span></label><label class="pill"><input type="checkbox" name="typ" value="Duo" checked><span>Duo</span></label><label class="pill"><input type="checkbox" name="typ" value="Trio" checked><span>Trio</span></label><label class="pill"><input type="checkbox" name="typ" value="Zasedací místnost" checked><span>Zasedací místnost</span></label></div></fieldset>
+        <fieldset><legend>Vybavení</legend><div class="pills"><label class="pill"><input type="checkbox" name="vybaveni" value="Projektor"><span>Projektor</span></label><label class="pill"><input type="checkbox" name="vybaveni" value="Monitor"><span>Monitor</span></label><label class="pill"><input type="checkbox" name="vybaveni" value="Kávovar"><span>Kávovar</span></label><label class="pill"><input type="checkbox" name="vybaveni" value="Kavárna"><span>Kavárna</span></label></div></fieldset>
+        <p><label for="patro">Patro</label><select id="patro" name="patro"><option value="">Všechna</option><option>1</option><option>2</option><option selected>3</option></select></p>
+        <button class="btn btn-dark" type="submit">Použít filtr</button>
+      </form>
+      <section class="results" aria-labelledby="vysledky">
+        <div class="results-head"><h2 id="vysledky">6 místností</h2><p class="legend"><span class="k free">volno</span><span class="k part">částečně</span><span class="k busy">obsazeno</span></p></div>
+        <ul class="cards three"><li><article class="card office">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1765371512336-99c2b1c6975f?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Fotografie: Místnost 301" width="800" height="560" loading="lazy"><p class="badge ok">Volná</p></div>
+          <div class="card-body">
+            <h3>Místnost 301</h3>
+            <p class="meta">Sólo, 3. patro, kapacita 1</p>
+            <ul class="chips" aria-label="Vybavení"><li>Monitor</li></ul>
+            <div class="timeline" role="img" aria-label="Obsazeno od 15:00 do 18:00"><i class="busy" style="left:54.55%;width:18.18%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p>
+            <div class="card-foot"><p class="price"><strong>120 Kč</strong> / hod.</p><a class="btn" href="rezervace.html">Rezervovat<span class="sr">: Místnost 301</span></a></div>
+          </div>
+        </article></li><li><article class="card office">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1656646424651-95b048b70b1b?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Fotografie: Místnost 303" width="800" height="560" loading="lazy"><p class="badge warn">1 volné místo</p></div>
+          <div class="card-body">
+            <h3>Místnost 303</h3>
+            <p class="meta">Duo, 3. patro, kapacita 2</p>
+            <ul class="chips" aria-label="Vybavení"><li>Monitor</li><li>Kávovar</li></ul>
+            <div class="timeline" role="img" aria-label="Jedno místo obsazeno od 8:00 do 14:00"><i class="part" style="left:12.12%;width:36.36%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p>
+            <div class="card-foot"><p class="price"><strong>90 Kč</strong> / hod.</p><a class="btn" href="rezervace.html">Rezervovat<span class="sr">: Místnost 303</span></a></div>
+          </div>
+        </article></li><li><article class="card office">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1595846265893-f433f6cca81d?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Fotografie: Místnost 305" width="800" height="560" loading="lazy"><p class="badge warn">2 volná místa</p></div>
+          <div class="card-body">
+            <h3>Místnost 305</h3>
+            <p class="meta">Trio, 3. patro, kapacita 3</p>
+            <ul class="chips" aria-label="Vybavení"><li>Monitor</li><li>Projektor</li></ul>
+            <div class="timeline" role="img" aria-label="Částečně obsazeno od 6:00 do 12:00 a od 16:00 do 20:00"><i class="part" style="left:0.00%;width:36.36%"></i><i class="part" style="left:60.61%;width:24.24%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p>
+            <div class="card-foot"><p class="price"><strong>80 Kč</strong> / hod.</p><a class="btn" href="rezervace.html">Rezervovat<span class="sr">: Místnost 305</span></a></div>
+          </div>
+        </article></li><li><article class="card office">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1571624436279-b272aff752b5?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Fotografie: Místnost 306" width="800" height="560" loading="lazy"><p class="badge ok">Volná</p></div>
+          <div class="card-body">
+            <h3>Místnost 306</h3>
+            <p class="meta">Zasedací místnost, 3. patro, kapacita 8</p>
+            <ul class="chips" aria-label="Vybavení"><li>Projektor</li><li>Kávovar</li></ul>
+            <div class="timeline" role="img" aria-label="Obsazeno od 6:00 do 8:00 a od 17:00 do 21:00"><i class="busy" style="left:0.00%;width:12.12%"></i><i class="busy" style="left:66.67%;width:24.24%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p>
+            <div class="card-foot"><p class="price"><strong>350 Kč</strong> / hod.</p><a class="btn" href="rezervace.html">Rezervovat<span class="sr">: Místnost 306</span></a></div>
+          </div>
+        </article></li><li><article class="card office">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1606223226391-c267641c318c?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Fotografie: Místnost 302" width="800" height="560" loading="lazy"><p class="badge no">Obsazená</p></div>
+          <div class="card-body">
+            <h3>Místnost 302</h3>
+            <p class="meta">Sólo, 3. patro, kapacita 1</p>
+            <ul class="chips" aria-label="Vybavení"><li>Monitor</li></ul>
+            <div class="timeline" role="img" aria-label="Obsazeno od 7:00 do 16:00"><i class="busy" style="left:6.06%;width:54.55%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p>
+            <div class="card-foot"><p class="price"><strong>120 Kč</strong> / hod.</p><a class="btn btn-outline" href="rezervace.html">Čekat na uvolnění<span class="sr">: Místnost 302</span></a></div>
+          </div>
+        </article></li><li><article class="card office">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1715593949273-09009558300a?auto=format&amp;fit=crop&amp;w=800&amp;h=560&amp;q=75" alt="Fotografie: Místnost 304" width="800" height="560" loading="lazy"><p class="badge vip">Jen pro VIP</p></div>
+          <div class="card-body">
+            <h3>Místnost 304</h3>
+            <p class="meta">Sólo VIP, 3. patro, kapacita 1</p>
+            <ul class="chips" aria-label="Vybavení"><li>Monitor</li><li>Kávovar</li><li>Kavárna</li></ul>
+            <div class="timeline" role="img" aria-label="Obsazeno od 10:00 do 11:00"><i class="busy" style="left:24.24%;width:6.06%"></i></div><p class="scale" aria-hidden="true"><span>6:00</span><span>14:15</span><span>22:30</span></p>
+            <div class="card-foot"><p class="price"><strong>180 Kč</strong> / hod.</p><a class="btn btn-dark" href="index.html#vip">Získat VIP<span class="sr">: Místnost 304</span></a></div>
+          </div>
+        </article></li></ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap cols">
+      <div><p class="logo">deskly</p><p>Kanceláře na hodiny od firmy Kulatý stůl s.r.o.</p></div>
+      <div><h2>Prostory</h2><ul><li><a href="kancelare.html">Všechny kanceláře</a></li><li><a href="rezervace.html">Rezervace místnosti</a></li><li><a href="index.html#vip">Členství VIP</a></li></ul></div>
+      <div><h2>Účet</h2><ul><li><a href="ucet.html">Přihlášení a registrace</a></li><li><a href="moje-rezervace.html">Moje rezervace</a></li><li><a href="administrace.html">Administrace</a></li></ul></div>
+      <div><h2>Otevírací doba</h2><p>Každý den od <time datetime="06:00">6:00</time> do <time datetime="22:30">22:30</time></p></div>
+    </div>
+    <p class="wrap small">Školní projekt, údaje na webu jsou ukázkové. Fotografie z Unsplash.</p>
+  </footer>
+</body>
+</html>
